@@ -396,7 +396,7 @@
 .christmas-message p{color:#fff8e7;font-size:1.08rem;line-height:1.6}
 .christmas-message a{display:inline-flex;align-items:center;justify-content:center;padding:14px 25px;color:#3f2410;background:#f5d77b;border:1px solid #fff0b3;border-radius:999px;text-decoration:none;font-weight:800;white-space:nowrap;transition:transform .25s ease,background .25s ease}
 .christmas-message a:hover{background:#ffe7a3;transform:translateY(-2px)}
-.christmas-scene{position:fixed;inset:0;z-index:900;pointer-events:none;overflow:hidden}
+.christmas-scene{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}
 .christmas-scene .snowflake{position:absolute;top:-8vh;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:0;filter:drop-shadow(0 1px 3px rgba(0,0,0,.35));animation:snow-fall var(--dur) linear var(--delay) infinite;will-change:transform,opacity}
 @keyframes snow-fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg);opacity:0}10%{opacity:.8}50%{transform:translate3d(var(--sway),52vh,0) rotate(180deg);opacity:.75}90%{opacity:.65}100%{transform:translate3d(calc(var(--sway) * -1),112vh,0) rotate(360deg);opacity:0}}
 :root[data-theme="dark"][data-christmas="on"]{--light:#101e18;--dark:#f8fafc;--glass-bg:rgba(20,43,33,.96);--glass-border:rgba(212,175,55,.62)}
