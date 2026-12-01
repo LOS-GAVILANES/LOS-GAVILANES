@@ -366,88 +366,50 @@
 :root[data-theme="dark"] .cta-button:hover{background:#9f1239}
 @media(max-width:480px){.theme-toggle{top:10px;right:10px;padding:9px 12px;font-size:14px}}
 
-/* Noviembre: otoño, cempasúchil, tradición y fiestas de la temporada */
-:root[data-november="on"]{--primary:#d97706;--primary-hover:#b45309;--light:#fffbeb;--dark:#431407;--glass-bg:rgba(255,251,235,.94);--glass-border:rgba(245,158,11,.45)}
-.november-ribbon{display:none;padding:16px 20px;text-align:center;background:linear-gradient(90deg,#7c2d12,#9a3412,#7c2d12);color:#fef3c7;font-weight:700;font-size:clamp(15px,2.2vw,21px);border-top:2px solid #fbbf24;border-bottom:3px solid #f59e0b;box-shadow:0 6px 20px rgba(124,45,18,.25);letter-spacing:.3px}
-:root[data-november="on"] .november-ribbon{display:block}
 
-/* Papel picado tradicional en la parte superior del Hero */
-.papel-picado{display:none;position:absolute;top:0;left:0;right:0;z-index:3;justify-content:center;gap:6px;padding:0 8px;pointer-events:none;overflow:hidden}
-:root[data-november="on"] .papel-picado{display:flex}
-.papel-flag{flex:1 0 68px;max-width:110px;height:42px;background:var(--flag-color,#f59e0b);clip-path:polygon(0 0,100% 0,100% 72%,84% 100%,68% 72%,50% 100%,32% 72%,16% 100%,0 72%);opacity:.92;box-shadow:0 4px 10px rgba(0,0,0,.25);position:relative;animation:flag-wave 3.6s ease-in-out infinite alternate;transform-origin:top center}
-.papel-flag:nth-child(even){animation-delay:.9s}
-.papel-flag:nth-child(3n){animation-delay:1.7s}
-.papel-flag::after{content:'✦ ❖ ✦';position:absolute;inset:4px 0 auto;text-align:center;font-size:11px;color:rgba(255,255,255,.75);letter-spacing:2px}
-@keyframes flag-wave{0%{transform:rotate(-1.5deg) scaleY(.98)}100%{transform:rotate(1.5deg) scaleY(1.03)}}
-
-.november-decoration{display:none;position:absolute;z-index:2;left:0;right:0;top:52px;pointer-events:none;justify-content:space-around;font-size:clamp(24px,3.8vw,42px);filter:drop-shadow(0 4px 8px rgba(0,0,0,.55))}
-:root[data-november="on"] .november-decoration{display:flex}
-.november-decoration span{animation:float-autumn 4s ease-in-out infinite alternate}
-.november-decoration span:nth-child(even){animation-delay:1.2s}
-@keyframes float-autumn{0%{transform:translateY(0) rotate(-6deg)}100%{transform:translateY(8px) rotate(6deg)}}
-
-:root[data-november="on"] .hero::before{background:linear-gradient(135deg,rgba(67,20,7,.84),rgba(180,83,9,.52),rgba(88,28,135,.38))}
-:root[data-november="on"] .glass-card{border:2px solid rgba(245,158,11,.5);box-shadow:0 18px 50px rgba(67,20,7,.35)}
-:root[data-november="on"] .products-section{background:linear-gradient(135deg,#fef3c7,#ffedd5,#fde68a);border-top:2px solid #f59e0b}
-:root[data-november="on"] .badge{background:linear-gradient(135deg,#fde68a,#fcd34d);color:#78350f;border:1px solid #f59e0b;box-shadow:0 2px 10px rgba(217,119,6,.2)}
-:root[data-november="on"] .rating{color:#b45309}
-:root[data-november="on"] .cta-button{background:linear-gradient(135deg,#d97706,#b45309);color:#fff;box-shadow:0 8px 25px rgba(180,83,9,.4)}
-:root[data-november="on"] .cta-button:hover{background:linear-gradient(135deg,#b45309,#92400e)}
-:root[data-november="on"] .hero-cta-actions .cta-maps{background:#431407;border:1px solid #f59e0b}
-:root[data-november="on"] .hero-cta-actions .cta-maps:hover{background:#2a0c04}
-:root[data-november="on"] .info-icon{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
-
-/* Tarjeta destacada de Especiales de Noviembre */
-.november-promo-banner{display:none;background:linear-gradient(135deg,#7c2d12 0%,#9a3412 55%,#581c87 100%);color:#fffbeb;border-radius:26px;padding:34px 36px;margin-bottom:44px;border:2px solid #fbbf24;box-shadow:0 16px 36px rgba(124,45,18,.22);position:relative;overflow:hidden}
-:root[data-november="on"] .november-promo-banner{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
-.november-promo-content{flex:1 1 480px}
-.november-promo-tag{display:inline-flex;align-items:center;gap:6px;background:rgba(251,191,36,.22);border:1px solid #fbbf24;color:#fde68a;padding:5px 14px;border-radius:999px;font-size:.88rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
-.november-promo-content h3{font-size:clamp(1.5rem,2.6vw,2.1rem);color:#fef3c7;margin-bottom:10px;line-height:1.2}
-.november-promo-content p{color:#fed7aa;font-size:1.08rem;line-height:1.6;margin-bottom:16px}
-.november-promo-highlights{display:flex;flex-wrap:wrap;gap:10px}
-.november-promo-pill{background:rgba(255,251,235,.13);border:1px solid rgba(253,230,138,.4);color:#fffbeb;padding:7px 14px;border-radius:12px;font-size:.95rem;font-weight:600}
-.november-promo-cta{display:inline-flex;align-items:center;gap:10px;background:#fbbf24;color:#431407;font-weight:800;font-size:1.08rem;padding:15px 28px;border-radius:999px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform .25s ease,background .25s ease;white-space:nowrap}
-.november-promo-cta:hover{background:#f59e0b;transform:translateY(-3px)}
-
-/* Etiquetas de temporada en las tarjetas de productos */
-.seasonal-tag{display:none;margin-bottom:12px;padding:4px 12px;border-radius:999px;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:#fef3c7;color:#92400e;border:1px solid #f59e0b}
-:root[data-november="on"] .seasonal-tag{display:inline-block}
-:root[data-november="on"] .product-card.seasonal-star{border:2px solid #f59e0b;background:linear-gradient(180deg,#ffffff,#fffbeb)}
-
-:root[data-theme="dark"][data-november="on"]{--light:#1c120b;--dark:#f8fafc;--glass-bg:rgba(41,24,14,.94)}
-:root[data-theme="dark"][data-november="on"] .products-section{background:linear-gradient(135deg,#23140b,#351a10,#28122b)}
-:root[data-theme="dark"][data-november="on"] .product-card,
-:root[data-theme="dark"][data-november="on"] .info-item{background:#2e1d14;border-color:#d97706}
-:root[data-theme="dark"][data-november="on"] .product-card.seasonal-star{background:linear-gradient(180deg,#382215,#291810);border-color:#fbbf24}
-:root[data-theme="dark"][data-november="on"] .seasonal-tag{background:#451a03;color:#fde68a;border-color:#d97706}
-:root[data-theme="dark"][data-november="on"] .product-card h3,
-:root[data-theme="dark"][data-november="on"] .info-text h3,
-:root[data-theme="dark"][data-november="on"] .products-title{color:#fff7ed}
-:root[data-theme="dark"][data-november="on"] .product-card p,
-:root[data-theme="dark"][data-november="on"] .info-text p,
-:root[data-theme="dark"][data-november="on"] .products-subtitle{color:#fde68a}
-:root[data-theme="dark"][data-november="on"] .rating{color:#fbbf24}
-:root[data-theme="dark"][data-november="on"] .badge{color:#78350f}
-@media(max-width:600px){
-  .november-decoration{top:64px;font-size:22px}
-  .papel-flag{height:30px;flex-basis:46px}
-  .november-promo-banner{padding:24px 20px}
-  .november-promo-cta{width:100%;justify-content:center}
-}
-
-/* Lluvia continua y suave de pétalos de cempasúchil y hojas de otoño */
-.november-scene{position:fixed;inset:0;z-index:900;pointer-events:none;overflow:hidden}
-.november-scene .petal{position:absolute;top:-8vh;left:var(--x);font-size:var(--s);opacity:0;filter:drop-shadow(0 2px 3px #0006);animation:petal-fall var(--dur) ease-in-out var(--delay) infinite;will-change:transform,opacity}
-@keyframes petal-fall{
-0%{transform:translate(0,0) rotate(0deg);opacity:0}
-10%{opacity:.9}
-35%{transform:translate(var(--sway),34vh) rotate(115deg)}
-65%{transform:translate(calc(var(--sway) * -1),70vh) rotate(235deg)}
-88%{opacity:.85}
-100%{transform:translate(var(--sway),112vh) rotate(360deg);opacity:0}
-}
-@media(prefers-reduced-motion:reduce){.november-scene,.papel-flag,.november-decoration span{animation:none!important}.november-scene{display:none}}
-
+/* Edición navideña: identidad original de Los Gavilanes, sin alterar la mascota */
+:root[data-christmas="on"]{--primary:#b91c1c;--primary-hover:#991b1b;--dark:#17382b;--light:#fffaf0;--glass-bg:rgba(255,250,240,.95);--glass-border:rgba(212,175,55,.62);--box-shadow:0 16px 44px rgba(20,55,38,.22)}
+:root[data-christmas="on"] .hero::before{background:linear-gradient(135deg,rgba(12,55,39,.83),rgba(107,20,30,.56),rgba(22,54,40,.48))}
+:root[data-christmas="on"] .glass-card{z-index:6;border:2px solid rgba(212,175,55,.75);box-shadow:0 20px 55px rgba(15,48,34,.36)}
+.hero-mascot{display:block;width:clamp(142px,19vw,198px);height:auto;max-height:198px;object-fit:contain;margin:0 auto 17px;border-radius:50%;filter:drop-shadow(0 7px 12px rgba(0,0,0,.18))}
+:root[data-christmas="on"] .badge{color:#fff8e7;background:linear-gradient(135deg,#17613d,#0f452d);border:1px solid #d4af37;box-shadow:0 4px 14px rgba(18,75,48,.2)}
+:root[data-christmas="on"] h1{color:#a71925}
+:root[data-christmas="on"] .rating{color:#a87813}
+:root[data-christmas="on"] .cta-button{background:linear-gradient(135deg,#bd252b,#921c27);box-shadow:0 8px 25px rgba(145,25,35,.3)}
+:root[data-christmas="on"] .cta-button:hover{background:#7f1722}
+:root[data-christmas="on"] .hero-cta-actions .cta-maps{background:linear-gradient(135deg,#17613d,#10452e);border:1px solid #d4af37}
+:root[data-christmas="on"] .hero-cta-actions .cta-maps:hover{background:#0b3824}
+.christmas-garland{position:absolute;z-index:5;top:0;left:0;right:0;height:54px;display:flex;justify-content:space-around;align-items:flex-start;padding:0 4%;pointer-events:none;overflow:hidden}
+.christmas-garland::before{content:"";position:absolute;left:-2%;right:-2%;top:-22px;height:54px;border-bottom:5px solid #14532d;border-radius:0 0 50% 50%;filter:drop-shadow(0 3px 2px rgba(0,0,0,.35))}
+.christmas-garland i{position:relative;z-index:1;display:block;width:11px;height:15px;margin-top:18px;border-radius:50% 50% 45% 45%;background:#facc15;box-shadow:0 0 12px 3px rgba(250,204,21,.55);animation:christmas-glow 2.8s ease-in-out infinite alternate}
+.christmas-garland i:nth-child(3n){background:#ef4444;box-shadow:0 0 12px 3px rgba(239,68,68,.48);animation-delay:.7s}
+.christmas-garland i:nth-child(3n + 1){background:#fef3c7;box-shadow:0 0 12px 3px rgba(254,243,199,.5);animation-delay:1.3s}
+@keyframes christmas-glow{from{opacity:.65;transform:scale(.88)}to{opacity:1;transform:scale(1.08)}}
+.christmas-ribbon{padding:17px 20px;text-align:center;color:#fff8e7;font-weight:700;font-size:clamp(15px,2.2vw,21px);background:linear-gradient(90deg,#10452e,#17613d,#8f1d2c,#17613d,#10452e);border-top:2px solid #d4af37;border-bottom:3px solid #d4af37;box-shadow:0 6px 20px rgba(16,69,46,.2);letter-spacing:.25px}
+:root[data-christmas="on"] .products-section{background:linear-gradient(135deg,#fffaf0,#edf5e9,#fff1e8);border-top:2px solid #d4af37}
+:root[data-christmas="on"] .products-title{color:#174b34}
+:root[data-christmas="on"] .product-card{border:1px solid rgba(22,91,59,.12)}
+:root[data-christmas="on"] .product-card:hover{border-bottom-color:#b91c1c}
+.christmas-message{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:0 0 42px;padding:30px 34px;color:#fff8e7;background:linear-gradient(120deg,#10452e,#17613d 58%,#8f1d2c);border:2px solid #d4af37;border-radius:24px;box-shadow:0 14px 34px rgba(16,69,46,.2)}
+.christmas-message-copy{flex:1 1 440px}
+.christmas-message h3{margin:0 0 10px;color:#fff4d6;font-size:clamp(1.45rem,2.7vw,2rem);line-height:1.2}
+.christmas-message p{color:#fff8e7;font-size:1.08rem;line-height:1.6}
+.christmas-message a{display:inline-flex;align-items:center;justify-content:center;padding:14px 25px;color:#3f2410;background:#f5d77b;border:1px solid #fff0b3;border-radius:999px;text-decoration:none;font-weight:800;white-space:nowrap;transition:transform .25s ease,background .25s ease}
+.christmas-message a:hover{background:#ffe7a3;transform:translateY(-2px)}
+.christmas-scene{position:fixed;inset:0;z-index:900;pointer-events:none;overflow:hidden}
+.christmas-scene .snowflake{position:absolute;top:-8vh;left:var(--x);color:#fff;font-size:var(--s);line-height:1;opacity:0;filter:drop-shadow(0 1px 3px rgba(0,0,0,.35));animation:snow-fall var(--dur) linear var(--delay) infinite;will-change:transform,opacity}
+@keyframes snow-fall{0%{transform:translate3d(0,-5vh,0) rotate(0deg);opacity:0}10%{opacity:.8}50%{transform:translate3d(var(--sway),52vh,0) rotate(180deg);opacity:.75}90%{opacity:.65}100%{transform:translate3d(calc(var(--sway) * -1),112vh,0) rotate(360deg);opacity:0}}
+:root[data-theme="dark"][data-christmas="on"]{--light:#101e18;--dark:#f8fafc;--glass-bg:rgba(20,43,33,.96);--glass-border:rgba(212,175,55,.62)}
+:root[data-theme="dark"][data-christmas="on"] h1{color:#fca5a5}
+:root[data-theme="dark"][data-christmas="on"] .products-section{background:linear-gradient(135deg,#101e18,#172b22,#2b171c);border-top-color:#a88732}
+:root[data-theme="dark"][data-christmas="on"] .products-title{color:#fef3c7}
+:root[data-theme="dark"][data-christmas="on"] .christmas-ribbon{color:#fff8e7}
+:root[data-theme="dark"][data-christmas="on"] .christmas-message{background:linear-gradient(120deg,#0b3824,#123f2b 58%,#5b1822);border-color:#a88732}
+:root[data-theme="dark"][data-christmas="on"] .product-card,:root[data-theme="dark"][data-christmas="on"] .info-item{background:#1e3028;border-color:#355443}
+:root[data-theme="dark"][data-christmas="on"] .product-card h3,:root[data-theme="dark"][data-christmas="on"] .info-text h3{color:#f8fafc}
+:root[data-theme="dark"][data-christmas="on"] .product-card p,:root[data-theme="dark"][data-christmas="on"] .info-text p,:root[data-theme="dark"][data-christmas="on"] .products-subtitle{color:#d1d5db}
+@media(max-width:600px){.christmas-garland{height:40px;padding:0 2%}.christmas-garland i{width:8px;height:11px;margin-top:14px}.hero-mascot{width:142px;max-height:142px;margin-bottom:13px}.christmas-message{padding:24px 20px}.christmas-message a{width:100%}}
+@media(prefers-reduced-motion:reduce){.christmas-scene{display:none}.christmas-garland i{animation:none!important}.glass-card{animation:none!important;transform:translateY(0)}.product-card,.info-item,.cta-button,.christmas-message a{transition:none!important}html{scroll-behavior:auto}}
 .hero-cta-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; justify-content: center; }
         .hero-cta-actions .cta-button { padding: 14px 24px; font-size: 1rem; }
         .hero-cta-actions .cta-maps { background: #334155; color: #fff; box-shadow: 0 8px 25px #0003; }
@@ -472,44 +434,66 @@
         :root[data-theme="dark"] .phone-list a:hover { background:#4c3151; }
         @media(max-width:760px) { .road-notice {margin:38px 16px 0;padding:22px 18px;gap:12px}.road-notice-icon{font-size:2rem}.phone-list{grid-template-columns:1fr}.info-item{padding:20px 16px;gap:12px} }
 </style>
-<script>try{if(localStorage.getItem('gavilanes-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><script>document.documentElement.dataset.november='on';</script></head>
+<script>try{if(localStorage.getItem('gavilanes-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><script>document.documentElement.dataset.christmas='on';</script></head>
 
-<body><div class="november-scene" aria-hidden="true"><span class="petal" style="--x:59vw;--s:37px;--dur:9.1s;--delay:0.20s;--sway:6vw">🌼</span><span class="petal" style="--x:59vw;--s:36px;--dur:9.1s;--delay:0.48s;--sway:-4vw">🍂</span><span class="petal" style="--x:25vw;--s:36px;--dur:7.9s;--delay:0.76s;--sway:8vw">🌼</span><span class="petal" style="--x:25vw;--s:23px;--dur:7.8s;--delay:1.04s;--sway:-4vw">🍁</span><span class="petal" style="--x:13vw;--s:37px;--dur:8.9s;--delay:1.32s;--sway:-6vw">🌼</span><span class="petal" style="--x:78vw;--s:32px;--dur:9.4s;--delay:1.60s;--sway:8vw">🍂</span><span class="petal" style="--x:85vw;--s:25px;--dur:8.4s;--delay:1.88s;--sway:8vw">🌼</span><span class="petal" style="--x:10vw;--s:21px;--dur:6.6s;--delay:2.16s;--sway:-4vw">🍂</span><span class="petal" style="--x:78vw;--s:20px;--dur:8.8s;--delay:2.44s;--sway:4vw">🌼</span><span class="petal" style="--x:58vw;--s:38px;--dur:9.0s;--delay:2.72s;--sway:8vw">🍁</span><span class="petal" style="--x:31vw;--s:29px;--dur:8.0s;--delay:3.00s;--sway:-6vw">🌼</span><span class="petal" style="--x:60vw;--s:28px;--dur:7.7s;--delay:3.28s;--sway:8vw">🍂</span><span class="petal" style="--x:12vw;--s:28px;--dur:7.4s;--delay:3.56s;--sway:-4vw">🌼</span><span class="petal" style="--x:67vw;--s:29px;--dur:6.6s;--delay:3.84s;--sway:8vw">🍂</span><span class="petal" style="--x:15vw;--s:32px;--dur:6.8s;--delay:4.12s;--sway:4vw">🌼</span><span class="petal" style="--x:51vw;--s:22px;--dur:9.4s;--delay:4.40s;--sway:-6vw">🍁</span><span class="petal" style="--x:29vw;--s:26px;--dur:9.3s;--delay:4.68s;--sway:-6vw">🌼</span><span class="petal" style="--x:62vw;--s:32px;--dur:9.4s;--delay:4.96s;--sway:6vw">🍂</span><span class="petal" style="--x:55vw;--s:22px;--dur:8.2s;--delay:5.24s;--sway:-4vw">🌼</span><span class="petal" style="--x:88vw;--s:28px;--dur:7.5s;--delay:5.52s;--sway:4vw">🍂</span><span class="petal" style="--x:44vw;--s:20px;--dur:9.4s;--delay:5.80s;--sway:-6vw">🌼</span><span class="petal" style="--x:19vw;--s:27px;--dur:8.6s;--delay:6.08s;--sway:-6vw">🍁</span></div>
+<body><div class="christmas-scene" aria-hidden="true">
+<span class="snowflake" style="--x:5vw;--s:19px;--dur:12s;--delay:.2s;--sway:5vw">❄</span>
+<span class="snowflake" style="--x:14vw;--s:13px;--dur:10s;--delay:1.4s;--sway:-4vw">❅</span>
+<span class="snowflake" style="--x:24vw;--s:17px;--dur:13s;--delay:2.1s;--sway:6vw">❄</span>
+<span class="snowflake" style="--x:33vw;--s:12px;--dur:11s;--delay:.8s;--sway:-5vw">❅</span>
+<span class="snowflake" style="--x:42vw;--s:20px;--dur:14s;--delay:3.2s;--sway:4vw">❄</span>
+<span class="snowflake" style="--x:51vw;--s:14px;--dur:10s;--delay:1.8s;--sway:-6vw">❅</span>
+<span class="snowflake" style="--x:60vw;--s:18px;--dur:13s;--delay:2.8s;--sway:5vw">❄</span>
+<span class="snowflake" style="--x:69vw;--s:12px;--dur:11s;--delay:.5s;--sway:-4vw">❅</span>
+<span class="snowflake" style="--x:78vw;--s:20px;--dur:14s;--delay:3.7s;--sway:6vw">❄</span>
+<span class="snowflake" style="--x:87vw;--s:15px;--dur:12s;--delay:1.1s;--sway:-5vw">❅</span>
+<span class="snowflake" style="--x:96vw;--s:18px;--dur:13s;--delay:2.5s;--sway:4vw">❄</span>
+<span class="snowflake" style="--x:19vw;--s:11px;--dur:15s;--delay:4.4s;--sway:4vw">❅</span>
+<span class="snowflake" style="--x:47vw;--s:13px;--dur:12s;--delay:5.1s;--sway:-5vw">❄</span>
+<span class="snowflake" style="--x:74vw;--s:11px;--dur:15s;--delay:4.8s;--sway:5vw">❅</span>
+</div>
+
 <button type="button" id="themeToggle" class="theme-toggle" aria-label="Activar tema oscuro" aria-pressed="false">🌙 Modo oscuro</button>
 
     <header class="hero">
-        <div class="papel-picado" aria-hidden="true">
-            <span class="papel-flag" style="--flag-color:#f59e0b"></span>
-            <span class="papel-flag" style="--flag-color:#9333ea"></span>
-            <span class="papel-flag" style="--flag-color:#ea580c"></span>
-            <span class="papel-flag" style="--flag-color:#db2777"></span>
-            <span class="papel-flag" style="--flag-color:#d97706"></span>
-            <span class="papel-flag" style="--flag-color:#7e22ce"></span>
-            <span class="papel-flag" style="--flag-color:#f59e0b"></span>
-            <span class="papel-flag" style="--flag-color:#ea580c"></span>
-            <span class="papel-flag" style="--flag-color:#db2777"></span>
-            <span class="papel-flag" style="--flag-color:#9333ea"></span>
-            <span class="papel-flag" style="--flag-color:#f59e0b"></span>
-            <span class="papel-flag" style="--flag-color:#ea580c"></span>
-        </div>
-        <div class="november-decoration" aria-hidden="true"><span>🌼</span><span>🕯️</span><span>🍂</span><span>🦃</span><span>🍁</span><span>🌼</span></div>
+<div class="christmas-garland" aria-hidden="true">
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+</div>
         <div class="glass-card">
-            <span class="badge">🍂 Temporada de Noviembre • Especialidad en Pollo 🌼</span>
-            <h1>Los Gavilanes</h1>
+            <span class="badge">🎄 Edición navideña · Tradición y sabor</span>
+            <img class="hero-mascot" src="favicon.png" alt="Gavilán original de Rosticería Los Gavilanes" width="198" height="198" decoding="async">
+            <h1>¡Feliz Navidad!</h1>
             <div class="rating">
                 ⭐⭐⭐⭐ 4.3 (80 reseñas)
             </div>
             <p class="description">
-                Rosticería &quot;Los Gavilanes&quot; — Tradición, sabor y calidez para tu mesa este noviembre
+                Tradición, sabor y calidez para compartir en familia durante estas fiestas.
             </p>
             <div class="hero-cta-actions">
-                <a href="#menu" class="cta-button">🍗 Ver menú de temporada</a>
+                <a href="#menu" class="cta-button">🍗 Ver menú</a>
                 <a href="https://maps.app.goo.gl/VkP6N3KNesrVycSb7" target="_blank" rel="noopener noreferrer" class="cta-button cta-maps">📍 Ver en Maps</a>
             </div>
         </div>
     </header>
 
-    <div class="november-ribbon">🌼 ¡Tradición de Noviembre en Los Gavilanes! Pollo rostizado y piernas de pavo doraditas para tus reuniones de otoño 🍂🕯️</div>
+    <div class="christmas-ribbon">🎄 ¡Felices fiestas! Que el sabor de Los Gavilanes reúna a tu familia esta Navidad 🎁</div>
     <aside class="road-notice" aria-labelledby="road-notice-title">
         <div class="road-notice-icon" aria-hidden="true">📢</div>
         <div>
@@ -566,37 +550,28 @@
     <section class="products-section" id="menu">
         <div class="products-inner">
             <h2 class="products-title">🛒 Nuestros Productos</h2>
-            <p class="products-subtitle">El sabor tradicional que reúne a la familia este noviembre</p>
+            <p class="products-subtitle">El sabor tradicional para compartir en familia durante estas fiestas</p>
 
-            <div class="november-promo-banner">
-                <div class="november-promo-content">
-                    <span class="november-promo-tag">🌼 Especiales de Noviembre • Otoño en Familia</span>
-                    <h3>🦃 ¡Que no falte el sabor en tus reuniones de noviembre!</h3>
-                    <p>Para las tardes frescas de otoño, convivios familiares y puentes de noviembre, consiente a los tuyos con nuestro pollo recién rostizado y nuestras tradicionales piernas de pavo.</p>
-                    <div class="november-promo-highlights">
-                        <span class="november-promo-pill">🍗 Pollo dorado al punto</span>
-                        <span class="november-promo-pill">🦃 Piernas de pavo gigantes</span>
-                        <span class="november-promo-pill">🛵 Envío rápido a domicilio</span>
-                    </div>
+            <div class="christmas-message">
+                <div class="christmas-message-copy">
+                    <h3>🎄 El sabor de siempre para compartir en Navidad</h3>
+                    <p>Encuentra nuestros productos habituales: pollo rostizado, piernas de pavo, pescuesos, tortillas y refrescos. Gracias por permitirnos acompañar tu mesa en estas fiestas.</p>
                 </div>
-                <a href="tel:+525589675290" class="november-promo-cta">☎️ Pedir ahora a domicilio</a>
+                <a href="tel:+525589675290">☎️ Llamar para consultar</a>
             </div>
 
             <div class="products-grid">
-                <div class="product-card seasonal-star">
-                    <span class="seasonal-tag">🌼 Ideal para compartir</span>
+                <div class="product-card">
                     <div class="product-emoji">🍗</div>
                     <h3>Pollo Rostizado</h3>
                     <p>Entero, medio o por pieza. Jugoso y dorado al punto.</p>
                 </div>
-                <div class="product-card seasonal-star">
-                    <span class="seasonal-tag">🔥 Favorito de Noviembre</span>
+                <div class="product-card">
                     <div class="product-emoji">🦃</div>
                     <h3>Piernas de Pavo</h3>
                     <p>Grandes, sabrosas y perfectas para compartir en familia.</p>
                 </div>
                 <div class="product-card">
-                    <span class="seasonal-tag">🍂 Clásico para botanear</span>
                     <div class="product-emoji">🍖</div>
                     <h3>Pescuesos</h3>
                     <p>Una delicia rostizada, ideal para botanear o acompañar.</p>
