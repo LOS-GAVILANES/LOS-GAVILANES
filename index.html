@@ -1101,30 +1101,111 @@
                 flex: 1 1 120px;
             }
         }
+
+        /* Edición Año Nuevo: azul noche y dorado. El arte original del gavilán
+           permanece intacto en hero_gavilan_bg.jpg y favicon.png. */
+        :root[data-december="on"] {
+            --primary: #d4a843;
+            --primary-hover: #b88722;
+            --dark: #e8edf7;
+            --light: #0b1224;
+            --glass-bg: rgba(10, 18, 38, .88);
+            --glass-border: rgba(240, 196, 83, .68);
+            --box-shadow: 0 18px 52px rgba(0, 0, 0, .42);
+        }
+        :root[data-december="on"] body { background: #0b1224; color: #e8edf7; }
+        :root[data-december="on"] .hero::before {
+            background: linear-gradient(135deg, rgba(5, 12, 30, .48), rgba(12, 24, 55, .28), rgba(5, 12, 30, .42));
+        }
+        :root[data-december="on"] .glass-card {
+            background: rgba(7, 15, 34, .84);
+            border: 2px solid rgba(240, 196, 83, .82);
+            box-shadow: 0 20px 60px rgba(0,0,0,.48), 0 0 26px rgba(212,168,67,.12);
+        }
+        :root[data-december="on"] .badge {
+            background: linear-gradient(135deg, #17264a, #27365b);
+            color: #ffe7a0;
+            border: 1px solid #d4a843;
+        }
+        :root[data-december="on"] h1 { color: #f4d47d; }
+        :root[data-december="on"] p.description { color: #e2e8f0; }
+        :root[data-december="on"] .rating { color: #f4d47d; }
+        :root[data-december="on"] .cta-button {
+            background: linear-gradient(135deg, #d4a843, #a8791c);
+            color: #111827;
+            box-shadow: 0 8px 24px rgba(212,168,67,.25);
+        }
+        :root[data-december="on"] .hero-cta-actions .cta-maps {
+            background: #17264a; color: #f8fafc; border: 1px solid #d4a843;
+        }
+        :root[data-december="on"] .december-ribbon {
+            background: linear-gradient(90deg, #0b1224, #17264a, #0b1224);
+            color: #ffe7a0; border-color: #d4a843;
+        }
+        :root[data-december="on"] .newyear-banner {
+            background:
+                radial-gradient(circle at 14% 22%, rgba(212,168,67,.18) 0%, transparent 45%),
+                radial-gradient(circle at 88% 76%, rgba(59,130,246,.16) 0%, transparent 48%),
+                linear-gradient(135deg, #080f20 0%, #17264a 60%, #0b1224 100%);
+            border-color: #d4a843;
+        }
+        :root[data-december="on"] .products-section {
+            background: linear-gradient(135deg, #101a31, #0b1224);
+            border-top: 1px solid rgba(212,168,67,.55);
+        }
+        :root[data-december="on"] .products-title,
+        :root[data-december="on"] .product-card h3 { color: #f4d47d; }
+        :root[data-december="on"] .products-subtitle,
+        :root[data-december="on"] .product-card p { color: #cbd5e1; }
+        :root[data-december="on"] .product-card,
+        :root[data-december="on"] .info-item,
+        :root[data-december="on"] .map-wrapper {
+            background: #172238; color: #e8edf7;
+            border-color: rgba(212,168,67,.32);
+        }
+        :root[data-december="on"] .info-text h3 { color: #f4d47d; }
+        :root[data-december="on"] .info-text p { color: #cbd5e1; }
+        :root[data-december="on"] .info-icon {
+            background: #263657; color: #f4d47d; border: 1px solid #8a6a28;
+        }
+        :root[data-december="on"] footer {
+            background: #080f20; color: #cbd5e1; border-top-color: #334155;
+        }
+        :root[data-december="on"] .footer-logo { color: #f4d47d; }
+        :root[data-december="on"] .theme-toggle {
+            background: #17264a; color: #ffe7a0; border-color: #d4a843;
+        }
+        :root[data-december="on"] .december-promo-banner,
+        :root[data-december="on"] .christmas-lights,
+        :root[data-december="on"] .december-decoration,
+        :root[data-december="on"] .december-scene { display: none !important; }
+        :root[data-december="on"] .road-notice {
+            background: #1b2941; color: #e8edf7;
+            border-color: #d4a843; border-left-color: #d4a843;
+        }
+        :root[data-december="on"] .road-notice-label,
+        :root[data-december="on"] .road-notice h2 { color: #f4d47d; }
+        :root[data-december="on"] .road-notice p { color: #dbe4f0; }
+        :root[data-december="on"] .phone-list a {
+            background: #263657; color: #ffe7a0; border-color: #8a6a28;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            :root[data-december="on"] *, :root[data-december="on"] *::before,
+            :root[data-december="on"] *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                scroll-behavior: auto !important;
+                transition-duration: .01ms !important;
+            }
+        }
+
 </style>
 <script>try{if(localStorage.getItem('gavilanes-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><script>document.documentElement.dataset.december='on';</script></head>
 
-<body><div class="december-scene" aria-hidden="true"><span class="flake" style="--x:4vw;--s:18px;--dur:17.5s;--delay:-3.8s;--sway:4vw">❄&#xFE0E;</span><span class="flake" style="--x:9vw;--s:14px;--dur:20.5s;--delay:-11.4s;--sway:-3vw">❅</span><span class="flake" style="--x:14vw;--s:24px;--dur:16.0s;--delay:-2.4s;--sway:5vw">❆</span><span class="flake" style="--x:19vw;--s:16px;--dur:19.0s;--delay:-8.8s;--sway:-4vw">❅</span><span class="flake" style="--x:24vw;--s:22px;--dur:17.0s;--delay:-13.2s;--sway:6vw">❄&#xFE0E;</span><span class="flake" style="--x:29vw;--s:15px;--dur:22.0s;--delay:-6.5s;--sway:-5vw">❅</span><span class="flake" style="--x:34vw;--s:26px;--dur:15.5s;--delay:-1.7s;--sway:4vw">❆</span><span class="flake" style="--x:39vw;--s:17px;--dur:19.8s;--delay:-10.4s;--sway:-3vw">❅</span><span class="flake" style="--x:44vw;--s:20px;--dur:18.0s;--delay:-14.8s;--sway:5vw">❄&#xFE0E;</span><span class="flake" style="--x:49vw;--s:13px;--dur:21.2s;--delay:-5.1s;--sway:-4vw">❅</span><span class="flake" style="--x:54vw;--s:25px;--dur:16.4s;--delay:-11.0s;--sway:6vw">❆</span><span class="flake" style="--x:59vw;--s:18px;--dur:18.8s;--delay:-3.0s;--sway:-5vw">❅</span><span class="flake" style="--x:64vw;--s:22px;--dur:17.2s;--delay:-7.9s;--sway:4vw">❄&#xFE0E;</span><span class="flake" style="--x:69vw;--s:15px;--dur:21.6s;--delay:-14.4s;--sway:-3vw">❅</span><span class="flake" style="--x:74vw;--s:27px;--dur:15.8s;--delay:-5.7s;--sway:5vw">❆</span><span class="flake" style="--x:79vw;--s:16px;--dur:19.4s;--delay:-9.5s;--sway:-4vw">❅</span><span class="flake" style="--x:84vw;--s:21px;--dur:16.8s;--delay:-0.9s;--sway:6vw">❄&#xFE0E;</span><span class="flake" style="--x:89vw;--s:14px;--dur:20.8s;--delay:-12.4s;--sway:-3vw">❅</span><span class="flake" style="--x:94vw;--s:23px;--dur:16.6s;--delay:-4.4s;--sway:4vw">❆</span><span class="flake" style="--x:7vw;--s:20px;--dur:18.4s;--delay:-7.3s;--sway:5vw">❆</span><span class="flake" style="--x:16vw;--s:13px;--dur:22.4s;--delay:-15.6s;--sway:-4vw">❅</span><span class="flake" style="--x:27vw;--s:19px;--dur:17.8s;--delay:-3.3s;--sway:3vw">❄&#xFE0E;</span><span class="flake" style="--x:37vw;--s:24px;--dur:16.2s;--delay:-11.3s;--sway:-5vw">❆</span><span class="flake" style="--x:47vw;--s:16px;--dur:20.0s;--delay:-6.8s;--sway:4vw">❅</span><span class="flake" style="--x:57vw;--s:14px;--dur:21.8s;--delay:-13.8s;--sway:-3vw">❅</span><span class="flake" style="--x:67vw;--s:21px;--dur:17.0s;--delay:-1.5s;--sway:5vw">❄&#xFE0E;</span><span class="flake" style="--x:77vw;--s:18px;--dur:19.2s;--delay:-8.4s;--sway:-4vw">❆</span><span class="flake" style="--x:87vw;--s:25px;--dur:16.3s;--delay:-5.3s;--sway:6vw">❄&#xFE0E;</span><span class="flake" style="--x:96vw;--s:15px;--dur:20.4s;--delay:-10.8s;--sway:-3vw">❅</span><span class="flake" style="--x:12vw;--s:28px;--dur:15.2s;--delay:-6.1s;--sway:4vw">❆</span><span class="flake" style="--x:52vw;--s:23px;--dur:17.4s;--delay:-13.0s;--sway:-5vw">❄&#xFE0E;</span><span class="flake" style="--x:82vw;--s:17px;--dur:18.9s;--delay:-2.0s;--sway:3vw">❆</span></div>
+<body>
 <button type="button" id="themeToggle" class="theme-toggle" aria-label="Activar tema oscuro" aria-pressed="false">🌙 Modo oscuro</button>
-<audio id="bgMusic" src="musica_navidad.mp3" loop preload="none"></audio>
-<button type="button" id="musicToggle" class="music-toggle" aria-label="Reproducir música de fondo" aria-pressed="false">▶️ Música</button>
 
     <header class="hero">
-        <div class="christmas-lights" aria-hidden="true">
-            <span class="light-bulb" style="--bulb-color:#ef4444"></span>
-            <span class="light-bulb" style="--bulb-color:#fbbf24"></span>
-            <span class="light-bulb" style="--bulb-color:#22c55e"></span>
-            <span class="light-bulb" style="--bulb-color:#38bdf8"></span>
-            <span class="light-bulb" style="--bulb-color:#ef4444"></span>
-            <span class="light-bulb" style="--bulb-color:#fbbf24"></span>
-            <span class="light-bulb" style="--bulb-color:#22c55e"></span>
-            <span class="light-bulb" style="--bulb-color:#f8fafc"></span>
-            <span class="light-bulb" style="--bulb-color:#ef4444"></span>
-            <span class="light-bulb" style="--bulb-color:#fbbf24"></span>
-            <span class="light-bulb" style="--bulb-color:#22c55e"></span>
-            <span class="light-bulb" style="--bulb-color:#38bdf8"></span>
-        </div>
-        <div class="december-decoration" aria-hidden="true"><span>🎆</span><span>🥂</span><span>🎄</span><span>❄️</span><span>✨</span><span>🎇</span></div>
         <div class="glass-card">
             <span class="badge">🎆 Especial de Año Nuevo 2027 • Fin de Año y Fiestas 🥂✨</span>
             <h1>Los Gavilanes</h1>
@@ -1378,6 +1459,6 @@
 
     tryAutoplay();
 })();
-</script><script src="snow-elf.js" defer></script><script src="newyear-fireworks.js" defer></script></body>
+</script><script src="newyear-fireworks.js" defer></script></body>
 
 </html>
